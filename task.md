@@ -1,0 +1,14 @@
+- [x] បង្កើតឯកសារ HTML5 `index.html` ជាមួយរចនាសម្ព័ន្ធ Sidebar និង Modals
+- [x] បង្កើតឯកសារ CSS `style.css` ជាមួយរចនាបថទំនើប កូដពណ៌ និង Print Media CSS
+- [x] បង្កើតឯកសារ JS `app.js` ជាមួយ Logic គ្រប់គ្រង LocalStorage, សៀវភៅ, ការខ្ចី-សង និងការបោះពុម្ភ
+- [x] សាកល្បងដំណើរការ និងផ្ទៀងផ្ទាត់មុខងារទាំងអស់ (បោះពុម្ភ បន្ថែមសៀវភៅ ខ្ចី និងសង)
+- [x] បង្កើតឯកសារ `walkthrough.md` សម្រាប់ការណែនាំអំពីមុខងារ
+- [x] បន្ថែមបញ្ជីឈ្មោះសិស្ស (Student List) ក្នុងប្រព័ន្ធ
+- [x] បង្កើតមុខងារនាំចេញទិន្នន័យសិស្សជា Excel (CSV UTF-8 with BOM)
+- [x] បង្កើតមុខងារនាំចូលទិន្នន័យសិស្សពី Excel (CSV) ជាមួយការផ្ទៀងផ្ទាត់ស្ទួន ID
+- [x] បង្កើតការតភ្ជាប់ស្វ័យប្រវត្តរវាងការជ្រើសរើសសិស្ស និងការខ្ចីសៀវភៅ
+- [x] បន្ថែមមុខងារកែតម្រូវ និងលុបការខ្ចី-សងសៀវភៅ (Edit and Delete Borrowings)
+- [x] រៀបចំបញ្ជីបោះពុម្ភរបាយការណ៍ឱ្យបង្ហាញសៀវភៅច្រើនក្នុងឈ្មោះសិស្សតែមួយ (Group books by student in print reports)
+- [x] កែសម្រួលតារាងព័ត៌មានសិស្សលើបង្កាន់ដៃឱ្យមានបន្ទាត់តារាងច្បាស់លាស់ពេលព្រីន (Visible borders for student details table on print receipts)
+- [x] បន្ថែមមុខងារសមកាលកម្មទិន្នន័យទាំងអស់ជាមួយ Google Sheets លើ Dashboard (All-data Google Sheets Sync Integration)
+- [x] បន្ថែមផ្ទាំងចូលប្រើប្រាស់ និងសិទ្ធិចូលសម្រាប់បណ្ណារក្ស (Librarian Authentication and Session Security)
